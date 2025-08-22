@@ -32,8 +32,8 @@ sourceforge.jp にあった Wiki は消えてしまいました。。。Waybackm
 
 # リンク
 
-* [http://felicalib.tmurakam.org](https://web.archive.org/web/20130128080928/http://felicalib.tmurakam.org/) : プロジェクトWebページ
-* [http://libpasori.sourceforge.jp](https://web.archive.org/web/20130128080928/http://libpasori.sourceforge.jp/) : [project:libpasori](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/libpasori/)
-* [http://pc11.2ch.net/test/read.cgi/tech/1100532582/](https://web.archive.org/web/20130128080928/http://pc11.2ch.net/test/read.cgi/tech/1100532582/) : [FeliCa](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/FeliCa) でソフトを作りまくるスレ
-* [http://www.tmurakam.org](https://web.archive.org/web/20130128080928/http://www.tmurakam.org/) : 作者のサイト
-* [http://takanory.net/takalog/824](https://web.archive.org/web/20130128080928/http://takanory.net/takalog/824) : [FeliCa](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/FeliCa) の Id を python で読む
+* [http://felicalib.tmurakam.org](http://felicalib.tmurakam.org/) : プロジェクトWebページ
+* [http://libpasori.sourceforge.jp](http://libpasori.sourceforge.jp/) : [project:libpasori(https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/libpasori/)
+* [http://pc11.2ch.net/test/read.cgi/tech/1100532582/](http://pc11.2ch.net/test/read.cgi/tech/1100532582/) : [FeliCa](http://sourceforge.jp/projects/felicalib/wiki/FeliCa) でソフトを作りまくるスレ
+* [http://www.tmurakam.org](http://www.tmurakam.org/) : 作者のサイト
+* [http://takanory.net/takalog/824](http://takanory.net/takalog/824) : [FeliCa](http://sourceforge.jp/projects/felicalib/wiki/FeliCa) の Id を python で読む
