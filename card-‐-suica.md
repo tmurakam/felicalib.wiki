@@ -27,6 +27,7 @@ Suica/ICOCA/[PiTaPa](https://web.archive.org/web/20121223140105/http://sourcefor
 
 端末種の値は以下の通り
 
+```
 3 : 精算機
 4 : 携帯型端末
 5 : 車載端末
@@ -48,8 +49,11 @@ Suica/ICOCA/[PiTaPa](https://web.archive.org/web/20121223140105/http://sourcefor
 72 : VIEW ALTTE
 199 : 物販端末
 200 : 自販機
+```
+
 処理の値は以下の通り
 
+```
 1 : 運賃支払(改札出場)
 2 : チャージ
 3 : 券購(磁気券購入)
@@ -58,8 +62,8 @@ Suica/ICOCA/[PiTaPa](https://web.archive.org/web/20121223140105/http://sourcefor
 6 : 窓出 (改札窓口処理)
 7 : 新規 (新規発行)
 8 : 控除 (窓口控除)
-13 : バス ([PiTaPa](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/PiTaPa)系)
-15 : バス ([IruCa](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/IruCa)系)
+13 : バス (PiTaPa系)
+15 : バス (IruCa系)
 17 : 再発 (再発行処理)
 19 : 支払 (新幹線利用)
 20 : 入A (入場時オートチャージ)
@@ -75,10 +79,12 @@ Suica/ICOCA/[PiTaPa](https://web.archive.org/web/20121223140105/http://sourcefor
 203 : 入物 (入場現金併用物販)
 132 : 精算 (他社精算)
 133 : 精算 (他社入場精算)
-駅コード/店舗コード
-[http://www.denno.net/SFCardFan/](https://web.archive.org/web/20121223140105/http://www.denno.net/SFCardFan/) にあるサイバネ駅コードデータベースで調べられる。
+```
 
-駅名
+## 駅コード/店舗コード
+[http://www.denno.net/SFCardFan/) にあるサイバネ駅コードデータベースで調べられる。
+
+### 駅名
 端末種が 0xc7, 0xc8, 0x05 以外の場合。
 
 駅名については地区コード([AreaCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/AreaCode))、線区コード([LineCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/LineCode))、駅順コード([StationCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/StationCode))から調べる。 ここで、地区コードは以下のように求める。
@@ -86,12 +92,14 @@ Suica/ICOCA/[PiTaPa](https://web.archive.org/web/20121223140105/http://sourcefor
 線区が 0x7f 以下のとり : 0 (JR線)
 線区が 0x80 以上でリージョンが 0 のとき : 1 (関東公営・私鉄)
 線区が 0x80 以上でリージョンが 1 のとき : 2 (関西公営・私鉄)
-店舗名
+
+### 店舗名
+
 端末種が 0xc7, 0xc8 の場合。
 
 店舗については、エリア([AreaCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/AreaCode))、端末([TerminalCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/TerminalCode))、線区([LineCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/LineCode))、駅順([StationCode](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/StationCode))の４バイトで検索する。 エリアコードは 1:Suica/PASMO, 2:ICOCA, 4:[IruCa](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/IruCa) となっている。しかし、履歴にはエリアコードは記録されておらず、 さらに Suica/PASMO 間でコード重複があるので、100% 確実に店舗名を知ることは不可能。
 
-車載端末(バス)
+### 車載端末(バス)
 端末種が 0x05 の場合。
 
 このときは、線区/駅順をキーに [IruCa](https://web.archive.org/web/20121223140105/http://sourceforge.jp/projects/felicalib/wiki/IruCa)停留所コードテーブルを見れば良い。
