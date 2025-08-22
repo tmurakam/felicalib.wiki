@@ -20,7 +20,7 @@ Waybackmachine から復旧中。とはいえ 2010年頃のものなのでだい
 * API のドキュメントを整備する
 * 書き込み用の API
   - API はだいたいわかっているのですぐ作れるが、テスト環境がない。 誰かテストしてくれるなら作るけど。
-  - と、思ったら、[DoCoMo](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/DoCoMo) のモバイルFelicaのフリー領域なら 普通に書き込みできることが判明。 ちゃんと書き込みできることを確認した。次バージョンには API 追加予定。
+  - と、思ったら、DoCoMo のモバイルFelicaのフリー領域なら 普通に書き込みできることが判明。 ちゃんと書き込みできることを確認した。次バージョンには API 追加予定。
 * .NET 向けライブラリも作る > 完了
 
 あと、Edy とか Suica とか nanaco の読み込み用の API もあると便利？
