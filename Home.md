@@ -4,9 +4,9 @@ Waybackmachine から復旧中。とはいえ 2010年頃のものなのでだい
 
 # プログラムから felicalib を利用する方法 (開発者向け)
 
-* Cpp - C/C++での利用方法
-* CSharp - C#での利用方法
-* x64 - Windows x64 環境での利用について
+* [Cpp](Cpp) - C/C++での利用方法
+* [CSharp](CSharp) - C#での利用方法
+* [x64](x64) - Windows x64 環境での利用について
 
 # メモ類
 
