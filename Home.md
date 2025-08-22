@@ -10,12 +10,7 @@ Waybackmachine から復旧中。とはいえ 2010年頃のものなのでだい
 
 # メモ類
 
-* [各カードの解析情報](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/%E5%90%84%E3%82%AB%E3%83%BC%E3%83%89%E3%81%AE%E8%A7%A3%E6%9E%90%E6%83%85%E5%A0%B1)
-  * [nanaco](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/nanaco)
-  * [suica](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/suica)
-  * [Edy](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/Edy)
-  * [WAON](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/WAON)
-  * [QUICPay](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/QUICPay)
+* 各カードの解析情報: 右側メニューから参照
 * [USB2-NFC対応](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/USB2-NFC%E5%AF%BE%E5%BF%9C)
 
 # ToDo
