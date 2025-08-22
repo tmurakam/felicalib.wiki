@@ -10,8 +10,10 @@ Waybackmachine から復旧中。とはいえ 2010年頃のものなのでだい
 
 # メモ類
 
-* 各カードの解析情報: 右側メニューから参照
-* [USB2-NFC対応](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/USB2-NFC%E5%AF%BE%E5%BF%9C)
+以下は右側メニューから参照ください
+
+* 各カードの解析情報
+* USB2-NFC対応
 
 # ToDo
 
