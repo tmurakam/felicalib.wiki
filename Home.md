@@ -27,8 +27,8 @@ sourceforge.jp にあった Wiki は消えてしまいました。。。Waybackm
 あと、Edy とか Suica とか nanaco の読み込み用の API もあると便利？
 
 # felicalib を使用しているソフト
-* [http://moneyimport.sourceforge.jp](https://web.archive.org/web/20130128080928/http://moneyimport.sourceforge.jp/) : Felica2Money (同じ作者)
-* [http://hp.vector.co.jp/authors/VA001911/freeware/doc_felica.html](https://web.archive.org/web/20130128080928/http://hp.vector.co.jp/authors/VA001911/freeware/doc_felica.html) : [FeliCa](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/FeliCa) Raw Viewer
+* [http://moneyimport.sourceforge.jp](http://moneyimport.sourceforge.jp/) : Felica2Money (同じ作者)
+* [http://hp.vector.co.jp/authors/VA001911/freeware/doc_felica.html](http://hp.vector.co.jp/authors/VA001911/freeware/doc_felica.html) : [FeliCa](http://sourceforge.jp/projects/felicalib/wiki/FeliCa) Raw Viewer
 
 # リンク
 
