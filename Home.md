@@ -1,4 +1,6 @@
-sourceforge.jp にあった Wiki は消えてしまいました。。。Waybackmachine から復旧中
+sourceforge.jp にあった Wiki は消えてしまいました。。。
+
+Waybackmachine から復旧中。とはいえ 2010年頃のものなのでだいぶ古い
 
 # プログラムから felicalib を利用する方法 (開発者向け)
 
@@ -27,10 +29,15 @@ sourceforge.jp にあった Wiki は消えてしまいました。。。Waybackm
 あと、Edy とか Suica とか nanaco の読み込み用の API もあると便利？
 
 # felicalib を使用しているソフト
+
+古すぎてほぼリンク全滅。。。
+
 * [http://moneyimport.sourceforge.jp](http://moneyimport.sourceforge.jp/) : Felica2Money (同じ作者)
 * [http://hp.vector.co.jp/authors/VA001911/freeware/doc_felica.html](http://hp.vector.co.jp/authors/VA001911/freeware/doc_felica.html) : [FeliCa](http://sourceforge.jp/projects/felicalib/wiki/FeliCa) Raw Viewer
 
 # リンク
+
+古すぎてほぼリンク全滅。。。
 
 * [http://felicalib.tmurakam.org](http://felicalib.tmurakam.org/) : プロジェクトWebページ
 * [http://libpasori.sourceforge.jp](http://libpasori.sourceforge.jp/) : [project:libpasori(https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/libpasori/)
