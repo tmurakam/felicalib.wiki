@@ -4,9 +4,9 @@ Waybackmachine から復旧中。とはいえ 2010年頃のものなのでだい
 
 # プログラムから felicalib を利用する方法 (開発者向け)
 
-* [Cpp](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/Cpp) - C/C++での利用方法
-* [CSharp](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/CSharp) - C#での利用方法
-* [x64](https://web.archive.org/web/20130128080928/http://sourceforge.jp/projects/felicalib/wiki/x64) - Windows x64 環境での利用について
+* Cpp - C/C++での利用方法
+* CSharp - C#での利用方法
+* x64 - Windows x64 環境での利用について
 
 # メモ類
 
